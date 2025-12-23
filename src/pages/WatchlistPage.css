@@ -1,0 +1,41 @@
+.watchlist-page {
+  padding: 20px;
+}
+
+.watchlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.watchlist-count {
+  font-size: 16px;
+  color: #666;
+}
+
+.empty-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.watchlist-stock-card {
+  position: relative;
+}
+
+.watchlist-stock-card .remove-button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.watchlist-stock-card:hover .remove-button {
+  background: rgba(255, 255, 255, 1);
+}
