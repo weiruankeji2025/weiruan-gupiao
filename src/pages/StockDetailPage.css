@@ -1,0 +1,30 @@
+.stock-detail-page {
+  padding: 20px;
+}
+
+.stock-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.stock-info {
+  flex: 1;
+}
+
+.chart-card,
+.info-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+  .stock-header-section {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
